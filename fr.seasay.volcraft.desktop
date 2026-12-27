@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=VolCraft
+GenericName=Contrôle audio système
+Comment=Volume jusqu'à +500%, mixage par application, égaliseur 10 bandes et réduction de bruit
+Exec=/home/seasay/Projets/volcraft/volcraft-lancer.py
+Icon=fr.seasay.volcraft
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+StartupNotify=true

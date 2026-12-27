@@ -1,4 +1,4 @@
-/* VolCraft — thème sombre cohérent */
+/* VolCraft — thème sombre studio */
 @define-color bg #0f1115;
 @define-color bg2 #151920;
 @define-color bg3 #1c222c;
@@ -6,30 +6,55 @@
 @define-color fg #e9edf3;
 @define-color dim #98a4b5;
 @define-color accent #ff7a2f;
+@define-color accent2 #ffb347;
 @define-color ok #3ddc84;
+@define-color warn #ffc857;
 @define-color err #ff5c5c;
 
 window, window.background { background-color: @bg; color: @fg; }
 
 .app-title { font-weight: 800; letter-spacing: 0.6px; }
 
-headerbar { background: linear-gradient(180deg, #1a1f28 0%, #12161d 100%);
-  border-bottom: 1px solid @border; min-height: 44px; }
-
-.app-card {
-  background: @bg2;
-  border: 1px solid @border;
-  border-radius: 8px;
-  padding: 8px;
+headerbar {
+  background: linear-gradient(180deg, #1a1f28 0%, #12161d 100%);
+  border-bottom: 1px solid @border;
+  min-height: 48px;
 }
 
-.mid-value { color: @fg; font-weight: 600; }
+button { background: #1e2530; border: 1px solid @border; color: @fg; border-radius: 6px; padding: 4px 10px; }
+button:hover { background: #273040; border-color: #3a4658; }
+button:checked { background: linear-gradient(180deg, #ff8a45 0%, #f26a1b 100%); color: #fff; border-color: #e58a4a; }
+
+scale trough { background: #232a35; border-radius: 4px; min-height: 8px; }
+scale highlight { background: @accent; border-radius: 4px; }
+scale slider { background: #ffffff; border-radius: 50%; min-width: 12px; min-height: 12px; }
+
+/* cartes */
+.vc-card {
+  background: @bg2;
+  border: 1px solid @border;
+  border-radius: 10px;
+  padding: 12px;
+}
+.vc-section-title { color: @dim; font-size: 0.8em; letter-spacing: 0.12em; font-weight: 700; }
+.vc-badge {
+  font-size: 0.75em; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: alpha(#ffffff, 0.08); color: @dim;
+}
+.pill-ok   { background: alpha(@ok, 0.18); color: @ok; }
+.pill-warn { background: alpha(@warn, 0.18); color: @warn; }
+.pill-err  { background: alpha(@err, 0.20); color: @err; }
+.pill-off  { background: #232a35; color: @dim; }
+.pill-rec  { background: alpha(@accent, 0.22); color: @accent2; }
+
 .dim { color: @dim; font-size: 0.9em; }
 .hint { color: @dim; font-style: italic; font-size: 0.85em; }
+.mid-value { color: @fg; font-weight: 600; }
 
-button { background: #1e2530; border: 1px solid @border; color: @fg; }
-button:hover { background: #273040; border-color: #3a4658; }
-button:checked { background: linear-gradient(180deg, #ff8a45 0%, #f26a1b 100%); color: #fff; }
+.big-value { font-size: 1.6em; font-weight: 800; color: @fg; }
 
-scale trough { background: #232a35; }
-scale highlight { background: @accent; }
+.app-card { background: @bg3; border: 1px solid @border; border-radius: 8px; padding: 8px 10px; }
+
+/* sliders EQ verticaux */
+scale.vertical trough { min-width: 8px; }
+scale.vertical slider { min-width: 16px; min-height: 16px; }
