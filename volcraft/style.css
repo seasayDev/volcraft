@@ -1,0 +1,35 @@
+/* VolCraft — thème sombre cohérent */
+@define-color bg #0f1115;
+@define-color bg2 #151920;
+@define-color bg3 #1c222c;
+@define-color border #2a3240;
+@define-color fg #e9edf3;
+@define-color dim #98a4b5;
+@define-color accent #ff7a2f;
+@define-color ok #3ddc84;
+@define-color err #ff5c5c;
+
+window, window.background { background-color: @bg; color: @fg; }
+
+.app-title { font-weight: 800; letter-spacing: 0.6px; }
+
+headerbar { background: linear-gradient(180deg, #1a1f28 0%, #12161d 100%);
+  border-bottom: 1px solid @border; min-height: 44px; }
+
+.app-card {
+  background: @bg2;
+  border: 1px solid @border;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.mid-value { color: @fg; font-weight: 600; }
+.dim { color: @dim; font-size: 0.9em; }
+.hint { color: @dim; font-style: italic; font-size: 0.85em; }
+
+button { background: #1e2530; border: 1px solid @border; color: @fg; }
+button:hover { background: #273040; border-color: #3a4658; }
+button:checked { background: linear-gradient(180deg, #ff8a45 0%, #f26a1b 100%); color: #fff; }
+
+scale trough { background: #232a35; }
+scale highlight { background: @accent; }
